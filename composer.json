@@ -9,11 +9,8 @@
 		{ "name": "Tim Gunter", "email": "tim@vanillaforums.com", "role": "developer" }
 	],
 	"require": {
-		"php": ">=5.4.0",
-        "vanilla/garden-password": "~1.0"
-	},
-	"suggest": {
-		"php": ">=5.5.0"
+		"php": ">=7.4.0",
+        "prosembler/garden-password": "~1.0"
 	},
 	"autoload": {
 		"psr-4": {
